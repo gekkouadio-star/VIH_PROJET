@@ -1,0 +1,19 @@
+# --- Cœur du projet ---
+pandas==2.3.3
+numpy==2.2.6
+
+# --- Data Science & IA ---
+scikit-learn==1.7.2
+scipy==1.15.3
+
+# --- Visualisation & Dashboard ---
+streamlit==1.55.0
+plotly==6.6.0
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# --- Utilitaires ---
+requests==2.33.0
+pycountry==26.2.16
+pycountry-convert==0.7.2
+pillow==12.1.1

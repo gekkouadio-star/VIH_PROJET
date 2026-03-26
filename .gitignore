@@ -1,0 +1,20 @@
+# --- ENVIRONNEMENT ---
+env/
+venv/
+.env
+.DS_Store
+
+# --- PYTHON ---
+__pycache__/
+*.py[cod]
+
+# --- DONNÉES ET RÉSULTATS (PRIVÉ) ---
+# On ignore tout le contenu de ces dossiers
+data/
+output/
+
+# Sauf le fichier de structure si nécessaire (optionnel)
+# !data/.gitkeep
+
+# --- STREAMLIT ---
+.streamlit/
